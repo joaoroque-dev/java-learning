@@ -34,5 +34,7 @@ public class Program {
 		
 		System.out.println();
 		System.out.printf("Updated data: " + emp.name + " $ %.2f%n", emp.netSalary());
+		
+		sc.close();
 	}
 }
